@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rilievo | ALPHACA</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/css/style.css">
+    <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+    
+</head>
+<body>
+    <header>
+        <div class="header-inner">
+            <a href="/" class="logo">ALPHACA</a>
+            <button class="menu-toggle" onclick="document.querySelector('nav').classList.toggle('active')">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav>
+                <a href="/elisuperfici/">Elisuperfici HEMS</a>
+                <a href="/formazione/">Formazione</a>
+                <a href="/rilievo/" class="active">Rilievo</a>
+                <a href="/architettura/">Architettura</a>
+                <span class="nav-separator"></span>
+                <a href="/chi-siamo/">Chi siamo</a>
+                <a href="/rassegna-stampa/">Rassegna stampa</a>
+                <a href="/contatti/">Contatti</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-hero">
+    <p class="page-hero-label">Rilievo</p>
+    <h1>Rilievo digitale di precisione</h1>
+    <p class="page-hero-intro">Topografia tradizionale, aerofotogrammetria con drone e laser scanner 3D. Acquisizione dati ad alta precisione per progettazione, documentazione e monitoraggio del territorio.</p>
+</section>
+
+<section class="content-section">
+    <div class="section-header">
+        <p class="section-label">Tecnologie</p>
+        <h2 class="section-title">I nostri strumenti</h2>
+    </div>
+    <div class="tecnologie-grid">
+        <div class="tecnologia-card">
+            <div class="tecnologia-img">[Foto topografia]</div>
+            <div class="tecnologia-content">
+                <h3>Topografia</h3>
+                <p>Rilievi plano-altimetrici di precisione con stazioni totali e GPS RTK. Tracciamenti, frazionamenti, aggiornamenti catastali.</p>
+            </div>
+        </div>
+        <div class="tecnologia-card">
+            <div class="tecnologia-img">[Foto drone]</div>
+            <div class="tecnologia-content">
+                <h3>Aerofotogrammetria UAV</h3>
+                <p>Rilievi con drone per ortofoto ad alta risoluzione, modelli 3D del terreno, calcolo volumi, monitoraggio cantieri.</p>
+            </div>
+        </div>
+        <div class="tecnologia-card">
+            <div class="tecnologia-img">[Foto laser scanner]</div>
+            <div class="tecnologia-content">
+                <h3>Laser Scanner 3D</h3>
+                <p>Scansioni ad alta densità per rilievi architettonici, documentazione BIM, analisi strutturali, beni culturali.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="content-section alt-bg">
+    <div class="content-inner">
+        <div class="section-header">
+            <p class="section-label">Deliverable</p>
+            <h2 class="section-title">Output disponibili</h2>
+        </div>
+        <div class="output-grid">
+            <div class="output-item">Nuvole di punti georeferenziate</div>
+            <div class="output-item">Modelli 3D mesh e superfici</div>
+            <div class="output-item">Ortofoto ad alta risoluzione</div>
+            <div class="output-item">DTM e DSM</div>
+            <div class="output-item">Elaborati grafici 2D</div>
+            <div class="output-item">Rilievi catastali</div>
+            <div class="output-item">Curve di livello</div>
+            <div class="output-item">Relazioni tecniche</div>
+        </div>
+    </div>
+</section>
+
+<section class="cta-section">
+    <h2>Contattaci</h2>
+    <p>Per un confronto tecnico o informazioni sui servizi offerti.</p>
+    <a href="/contatti/" class="btn btn-white">Contatti</a>
+</section>
+
+
+    <footer>
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <a href="/" class="logo">ALPHACA</a>
+                <p>Ingegneria e architettura.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Servizi</h4>
+                <ul>
+                    <li><a href="/elisuperfici/">Elisuperfici HEMS</a></li>
+                    <li><a href="/formazione/">Formazione</a></li>
+                    <li><a href="/rilievo/">Rilievo</a></li>
+                    <li><a href="/architettura/">Architettura</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Azienda</h4>
+                <ul>
+                    <li><a href="/chi-siamo/">Chi siamo</a></li>
+                    <li><a href="/rassegna-stampa/">Rassegna stampa</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contatti</h4>
+                <ul>
+                    <li><a href="mailto:info@alphaca.eu">info@alphaca.eu</a></li>
+                    <li><a href="tel:+39 000 000 0000">+39 000 000 0000</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>© 2024 ALPHACA. Tutti i diritti riservati.</span>
+            <span>P.IVA 00000000000</span>
+        </div>
+    </footer>
+    
+    <script>
+      if (window.netlifyIdentity) {
+        window.netlifyIdentity.on("init", user => {
+          if (!user) {
+            window.netlifyIdentity.on("login", () => {
+              document.location.href = "/admin/";
+            });
+          }
+        });
+      }
+    </script>
+    
+</body>
+</html>

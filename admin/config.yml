@@ -1,0 +1,88 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "src/assets/images"
+public_folder: "/assets/images"
+locale: 'it'
+
+collections:
+  - name: "progetti"
+    label: "Progetti HEMS"
+    folder: "src/progetti"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - {label: "Titolo", name: "title", widget: "string"}
+      - {label: "Località", name: "localita", widget: "string"}
+      - {label: "Regione", name: "regione", widget: "string"}
+      - {label: "Stato", name: "stato", widget: "select", options: [{label: "In corso", value: "in-progress"}, {label: "Completata", value: "completed"}, {label: "Omologata ENAC", value: "certified"}]}
+      - {label: "Anno", name: "anno", widget: "string"}
+      - {label: "Committente", name: "committente", widget: "string"}
+      - {label: "Tipologia", name: "tipologia", widget: "string", default: "Elisuperficie in elevazione"}
+      - {label: "Dimensioni FATO", name: "dimensioni", widget: "string", default: "20 × 20 m"}
+      - {label: "Immagine principale", name: "immagine", widget: "image", required: false}
+      - {label: "Galleria", name: "galleria", widget: "list", required: false, field: {label: "Immagine", name: "img", widget: "image"}}
+      - {label: "Introduzione", name: "intro", widget: "text"}
+      - {label: "Descrizione", name: "body", widget: "markdown"}
+
+  - name: "articoli"
+    label: "Rassegna Stampa"
+    folder: "src/articoli"
+    create: true
+    slug: "{{year}}-{{month}}-{{slug}}"
+    fields:
+      - {label: "Titolo", name: "title", widget: "string"}
+      - {label: "Testata", name: "testata", widget: "string"}
+      - {label: "Data", name: "data", widget: "datetime", format: "YYYY-MM-DD"}
+      - {label: "Link articolo", name: "link", widget: "string", required: false}
+      - {label: "Immagine", name: "immagine", widget: "image", required: false}
+      - {label: "Estratto", name: "estratto", widget: "text"}
+      - {label: "In evidenza", name: "featured", widget: "boolean", default: false}
+
+  - name: "team"
+    label: "Team"
+    folder: "src/team"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - {label: "Nome", name: "title", widget: "string"}
+      - {label: "Ruolo", name: "ruolo", widget: "string"}
+      - {label: "Ordine", name: "ordine", widget: "number", default: 10}
+      - {label: "Foto", name: "foto", widget: "image", required: false}
+      - {label: "Fondatore", name: "fondatore", widget: "boolean", default: false}
+      - {label: "Bio", name: "body", widget: "markdown", required: false}
+
+  - name: "pagine"
+    label: "Contenuti Pagine"
+    files:
+      - label: "Home"
+        name: "home"
+        file: "src/_data/home.json"
+        fields:
+          - {label: "Hero Label", name: "heroLabel", widget: "string"}
+          - {label: "Hero Titolo", name: "heroTitolo", widget: "string"}
+          - {label: "Hero Sottotitolo", name: "heroSottotitolo", widget: "text"}
+          - {label: "Numeri", name: "numeri", widget: "list", fields: [{label: "Valore", name: "valore", widget: "string"}, {label: "Etichetta", name: "etichetta", widget: "string"}]}
+
+      - label: "Contatti"
+        name: "contatti"
+        file: "src/_data/contatti.json"
+        fields:
+          - {label: "Titolo", name: "titolo", widget: "string"}
+          - {label: "Intro", name: "intro", widget: "text"}
+          - {label: "Email", name: "email", widget: "string"}
+          - {label: "Telefono", name: "telefono", widget: "string"}
+          - {label: "PEC", name: "pec", widget: "string"}
+          - {label: "Indirizzo", name: "indirizzo", widget: "text"}
+          - {label: "P.IVA", name: "piva", widget: "string"}
+          - {label: "Orari", name: "orari", widget: "string"}
+
+      - label: "Impostazioni Sito"
+        name: "settings"
+        file: "src/_data/settings.json"
+        fields:
+          - {label: "Nome Sito", name: "siteName", widget: "string"}
+          - {label: "Tagline", name: "tagline", widget: "string"}
+          - {label: "Email", name: "email", widget: "string"}
+          - {label: "Telefono", name: "telefono", widget: "string"}

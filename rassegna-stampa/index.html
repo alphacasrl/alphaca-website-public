@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rassegna Stampa | ALPHACA</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/css/style.css">
+    <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+    
+</head>
+<body>
+    <header>
+        <div class="header-inner">
+            <a href="/" class="logo">ALPHACA</a>
+            <button class="menu-toggle" onclick="document.querySelector('nav').classList.toggle('active')">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav>
+                <a href="/elisuperfici/">Elisuperfici HEMS</a>
+                <a href="/formazione/">Formazione</a>
+                <a href="/rilievo/">Rilievo</a>
+                <a href="/architettura/">Architettura</a>
+                <span class="nav-separator"></span>
+                <a href="/chi-siamo/">Chi siamo</a>
+                <a href="/rassegna-stampa/" class="active">Rassegna stampa</a>
+                <a href="/contatti/">Contatti</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-hero">
+    <p class="page-hero-label">Rassegna stampa</p>
+    <h1>Le nostre realizzazioni sui media</h1>
+    <p class="page-hero-intro">Una raccolta degli articoli e delle notizie che hanno documentato i progetti di elisuperfici HEMS realizzati sul territorio nazionale.</p>
+</section>
+
+<section class="content-section">
+    <div class="articles-grid" id="articles-container">
+        
+        
+        
+        
+        <article class="article-card featured-article">
+            <div class="article-image">[Anteprima]</div>
+            <div class="article-content">
+                <div class="article-meta">
+                    <span class="article-source">Il Quotidiano del Sud</span>
+                    <span class="article-date">12 Marzo 2024</span>
+                </div>
+                <h2 class="article-title"><a href="#">Inaugurata la nuova elisuperficie dell&#39;ospedale di Cosenza</a></h2>
+                <p class="article-excerpt">La struttura permetterà il trasporto rapido dei pazienti in emergenza, collegando l&#39;ospedale alla rete regionale di elisoccorso. Un traguardo importante per la sanità calabrese.</p>
+                <a href="#" class="article-link">Leggi l'articolo →</a>
+            </div>
+        </article>
+        
+        <article class="article-card">
+            <div class="article-image">[Anteprima]</div>
+            <div class="article-content">
+                <div class="article-meta">
+                    <span class="article-source">Gazzetta del Sud</span>
+                    <span class="article-date">28 Gennaio 2024</span>
+                </div>
+                <h2 class="article-title"><a href="#">Rete HEMS in Calabria: il progetto che salva vite</a></h2>
+                <p class="article-excerpt">Un piano ambizioso per dotare la regione di una rete capillare di elisoccorso, con nuove basi strategicamente distribuite.</p>
+                <a href="#" class="article-link">Leggi l'articolo →</a>
+            </div>
+        </article>
+        
+        <article class="article-card">
+            <div class="article-image">[Anteprima]</div>
+            <div class="article-content">
+                <div class="article-meta">
+                    <span class="article-source">LaC News</span>
+                    <span class="article-date">5 Novembre 2023</span>
+                </div>
+                <h2 class="article-title"><a href="#">Approvato il progetto per l&#39;elisuperficie di Crotone</a></h2>
+                <p class="article-excerpt">L&#39;ASP ha dato il via libera alla realizzazione della nuova base HEMS, che servirà l&#39;intera provincia.</p>
+                <a href="#" class="article-link">Leggi l'articolo →</a>
+            </div>
+        </article>
+        
+        
+        
+    </div>
+    
+    
+</section>
+
+
+<script>
+function loadMoreArticles() {
+    document.querySelectorAll('.hidden-article').forEach(el => el.style.display = 'block');
+    document.getElementById('load-more-container').style.display = 'none';
+}
+</script>
+
+
+
+    <footer>
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <a href="/" class="logo">ALPHACA</a>
+                <p>Ingegneria e architettura.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Servizi</h4>
+                <ul>
+                    <li><a href="/elisuperfici/">Elisuperfici HEMS</a></li>
+                    <li><a href="/formazione/">Formazione</a></li>
+                    <li><a href="/rilievo/">Rilievo</a></li>
+                    <li><a href="/architettura/">Architettura</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Azienda</h4>
+                <ul>
+                    <li><a href="/chi-siamo/">Chi siamo</a></li>
+                    <li><a href="/rassegna-stampa/">Rassegna stampa</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contatti</h4>
+                <ul>
+                    <li><a href="mailto:info@alphaca.eu">info@alphaca.eu</a></li>
+                    <li><a href="tel:+39 000 000 0000">+39 000 000 0000</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>© 2024 ALPHACA. Tutti i diritti riservati.</span>
+            <span>P.IVA 00000000000</span>
+        </div>
+    </footer>
+    
+    <script>
+      if (window.netlifyIdentity) {
+        window.netlifyIdentity.on("init", user => {
+          if (!user) {
+            window.netlifyIdentity.on("login", () => {
+              document.location.href = "/admin/";
+            });
+          }
+        });
+      }
+    </script>
+    
+</body>
+</html>

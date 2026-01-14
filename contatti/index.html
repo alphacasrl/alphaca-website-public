@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contatti | ALPHACA</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/css/style.css">
+    <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+    
+</head>
+<body>
+    <header>
+        <div class="header-inner">
+            <a href="/" class="logo">ALPHACA</a>
+            <button class="menu-toggle" onclick="document.querySelector('nav').classList.toggle('active')">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav>
+                <a href="/elisuperfici/">Elisuperfici HEMS</a>
+                <a href="/formazione/">Formazione</a>
+                <a href="/rilievo/">Rilievo</a>
+                <a href="/architettura/">Architettura</a>
+                <span class="nav-separator"></span>
+                <a href="/chi-siamo/">Chi siamo</a>
+                <a href="/rassegna-stampa/">Rassegna stampa</a>
+                <a href="/contatti/" class="active">Contatti</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-hero">
+    <p class="page-hero-label">Contatti</p>
+    <h1>Parliamo del vostro progetto</h1>
+    <p class="page-hero-intro">Siamo disponibili per un confronto tecnico, per rispondere alle vostre domande o per valutare insieme una collaborazione.</p>
+</section>
+
+<section class="content-section">
+    <div class="contact-layout">
+        <div class="contact-info">
+            <h2>Recapiti</h2>
+            <div class="contact-block">
+                <p class="contact-label">Email</p>
+                <p class="contact-value"><a href="mailto:info@alphaca.eu">info@alphaca.eu</a></p>
+            </div>
+            <div class="contact-block">
+                <p class="contact-label">Telefono</p>
+                <p class="contact-value"><a href="tel:+390000000000">+39 000 000 0000</a></p>
+                <p class="contact-note">Lun–Ven, 9:00–18:00</p>
+            </div>
+            <div class="contact-block">
+                <p class="contact-label">PEC</p>
+                <p class="contact-value"><a href="mailto:alphaca@pec.it">alphaca@pec.it</a></p>
+            </div>
+            <div class="contact-block">
+                <p class="contact-label">Sede</p>
+                <p class="contact-value">Via [Indirizzo], 00<br>00000 Città (Provincia)</p>
+            </div>
+            <div class="contact-block">
+                <p class="contact-label">P.IVA</p>
+                <p class="contact-value">00000000000</p>
+            </div>
+        </div>
+        <div class="contact-form">
+            <h2>Scrivici</h2>
+            <form name="contatti" method="POST" data-netlify="true">
+                <div class="form-group">
+                    <label class="form-label" for="nome">Nome e cognome</label>
+                    <input type="text" id="nome" name="nome" class="form-input" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label" for="email">Email</label>
+                    <input type="email" id="email" name="email" class="form-input" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label" for="telefono">Telefono (opzionale)</label>
+                    <input type="tel" id="telefono" name="telefono" class="form-input">
+                </div>
+                <div class="form-group">
+                    <label class="form-label" for="messaggio">Messaggio</label>
+                    <textarea id="messaggio" name="messaggio" class="form-textarea" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Invia messaggio</button>
+            </form>
+        </div>
+    </div>
+</section>
+
+
+    <footer>
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <a href="/" class="logo">ALPHACA</a>
+                <p>Ingegneria e architettura.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Servizi</h4>
+                <ul>
+                    <li><a href="/elisuperfici/">Elisuperfici HEMS</a></li>
+                    <li><a href="/formazione/">Formazione</a></li>
+                    <li><a href="/rilievo/">Rilievo</a></li>
+                    <li><a href="/architettura/">Architettura</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Azienda</h4>
+                <ul>
+                    <li><a href="/chi-siamo/">Chi siamo</a></li>
+                    <li><a href="/rassegna-stampa/">Rassegna stampa</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contatti</h4>
+                <ul>
+                    <li><a href="mailto:info@alphaca.eu">info@alphaca.eu</a></li>
+                    <li><a href="tel:+39 000 000 0000">+39 000 000 0000</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>© 2024 ALPHACA. Tutti i diritti riservati.</span>
+            <span>P.IVA 00000000000</span>
+        </div>
+    </footer>
+    
+    <script>
+      if (window.netlifyIdentity) {
+        window.netlifyIdentity.on("init", user => {
+          if (!user) {
+            window.netlifyIdentity.on("login", () => {
+              document.location.href = "/admin/";
+            });
+          }
+        });
+      }
+    </script>
+    
+</body>
+</html>
